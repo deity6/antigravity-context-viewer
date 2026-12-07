@@ -396,7 +396,7 @@
   "settings.clientLang.sourceValue": "AntigravityÇince · Topluluk",
   "settings.proxy.title": "🌐TUN'suz Yerel Proxy",
   "settings.proxy.statusLabel": "Proxy yapılandırması ve durumu",
-  "settings.proxy.urlLabel": "Yerel proxy URL, ör. http://127.0.0.1:7897:",
+  "settings.proxy.urlLabel": "Yerel proxy URL, ör. http://127.0.0.1:7890:",
   "settings.proxy.bypassLabel": "NO_PROXY listesini atla:",
   "settings.proxy.testBtn": "🔍 Proxy Bağlantısını Test Edin",
   "settings.colors.title": "🎨 Metrik ve Arka Plan Renkleri",

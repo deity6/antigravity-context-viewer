@@ -396,7 +396,7 @@
   "settings.clientLang.sourceValue": "AntigravityChinese · Спільнота",
   "settings.proxy.title": "🌐 Локальний проксі без TUN",
   "settings.proxy.statusLabel": "Конфігурація та стан проксі",
-  "settings.proxy.urlLabel": "URL локального проксі, напр. http://127.0.0.1:7897:",
+  "settings.proxy.urlLabel": "URL локального проксі, напр. http://127.0.0.1:7890:",
   "settings.proxy.bypassLabel": "Список винятків NO_PROXY:",
   "settings.proxy.testBtn": "🔍 Перевірити зʼєднання через проксі",
   "settings.colors.title": "🎨 Кольори метрик і фону",

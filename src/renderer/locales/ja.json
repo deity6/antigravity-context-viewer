@@ -396,7 +396,7 @@
   "settings.clientLang.sourceValue": "AntigravityChinese · コミュニティ",
   "settings.proxy.title": "🌐 TUN 不要ローカルプロキシ",
   "settings.proxy.statusLabel": "プロキシ設定と状態",
-  "settings.proxy.urlLabel": "ローカルプロキシ URL（例: http://127.0.0.1:7897）:",
+  "settings.proxy.urlLabel": "ローカルプロキシ URL（例: http://127.0.0.1:7890）:",
   "settings.proxy.bypassLabel": "バイパスリスト NO_PROXY:",
   "settings.proxy.testBtn": "🔍 プロキシ接続をテスト",
   "settings.colors.title": "🎨 指標と背景の色",

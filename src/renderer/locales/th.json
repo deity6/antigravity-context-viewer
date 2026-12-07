@@ -396,7 +396,7 @@
   "settings.clientLang.sourceValue": "ต้านแรงโน้มถ่วงจีน · ชุมชน",
   "settings.proxy.title": "🌐 TUN พร็อกซีท้องถิ่นฟรี",
   "settings.proxy.statusLabel": "การกำหนดค่าและสถานะพร็อกซี",
-  "settings.proxy.urlLabel": "พร็อกซีท้องถิ่น URL เช่น http://127.0.0.1:7897:",
+  "settings.proxy.urlLabel": "พร็อกซีท้องถิ่น URL เช่น http://127.0.0.1:7890:",
   "settings.proxy.bypassLabel": "รายการบายพาส NO_PROXY:",
   "settings.proxy.testBtn": "🔍 ทดสอบการเชื่อมต่อพร็อกซี",
   "settings.colors.title": "🎨 สีเมตริกและพื้นหลัง",

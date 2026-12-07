@@ -396,7 +396,7 @@
   "settings.clientLang.sourceValue": "مكافحة الجاذبيةالصينية · المجتمع",
   "settings.proxy.title": "🌐 وكيل محلي خالٍ من TUN",
   "settings.proxy.statusLabel": "تكوين الوكيل وحالته",
-  "settings.proxy.urlLabel": "الوكيل المحلي URL، على سبيل المثال. http://127.0.0.1:7897:",
+  "settings.proxy.urlLabel": "الوكيل المحلي URL، على سبيل المثال. http://127.0.0.1:7890:",
   "settings.proxy.bypassLabel": "قائمة التجاوز NO_PROXY:",
   "settings.proxy.testBtn": "🔍 اختبار اتصال الوكيل",
   "settings.colors.title": "🎨 الألوان المترية والخلفية",

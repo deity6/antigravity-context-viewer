@@ -396,7 +396,7 @@
   "settings.clientLang.sourceValue": "AntizwaartekrachtChinees · Gemeenschap",
   "settings.proxy.title": "🌐 TUN-vrije lokale proxy",
   "settings.proxy.statusLabel": "Proxyconfiguratie en -status",
-  "settings.proxy.urlLabel": "Lokale proxy URL, b.v. http://127.0.0.1:7897:",
+  "settings.proxy.urlLabel": "Lokale proxy URL, b.v. http://127.0.0.1:7890:",
   "settings.proxy.bypassLabel": "Lijst overslaan NO_PROXY:",
   "settings.proxy.testBtn": "🔍 Proxy-connectiviteit testen",
   "settings.colors.title": "🎨 Metrische en achtergrondkleuren",

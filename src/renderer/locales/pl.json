@@ -396,7 +396,7 @@
   "settings.clientLang.sourceValue": "Antygrawitacja chińska · Społeczność",
   "settings.proxy.title": "🌐 Lokalny serwer proxy bez TUN",
   "settings.proxy.statusLabel": "Konfiguracja i status serwera proxy",
-  "settings.proxy.urlLabel": "Lokalny serwer proxy URL, np. http://127.0.0.1:7897:",
+  "settings.proxy.urlLabel": "Lokalny serwer proxy URL, np. http://127.0.0.1:7890:",
   "settings.proxy.bypassLabel": "Pomiń listę NO_PROXY:",
   "settings.proxy.testBtn": "🔍 Przetestuj łączność proxy",
   "settings.colors.title": "🎨 Kolory metryczne i tła",

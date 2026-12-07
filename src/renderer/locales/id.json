@@ -396,7 +396,7 @@
   "settings.clientLang.sourceValue": "AntigravitasiCina · Komunitas",
   "settings.proxy.title": "🌐 Proxy Lokal bebas TUN",
   "settings.proxy.statusLabel": "Konfigurasi & status proxy",
-  "settings.proxy.urlLabel": "Proksi lokal URL, mis. http://127.0.0.1:7897:",
+  "settings.proxy.urlLabel": "Proksi lokal URL, mis. http://127.0.0.1:7890:",
   "settings.proxy.bypassLabel": "Lewati daftar NO_PROXY:",
   "settings.proxy.testBtn": "🔍 Uji Konektivitas Proksi",
   "settings.colors.title": "🎨 Metrik & Warna Latar Belakang",

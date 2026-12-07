@@ -396,7 +396,7 @@
   "settings.clientLang.sourceValue": "AntigravityChinese · 커뮤니티",
   "settings.proxy.title": "🌐 비-TUN 로컬 프록시",
   "settings.proxy.statusLabel": "프록시 구성 및 상태",
-  "settings.proxy.urlLabel": "로컬 프록시 URL (예: http://127.0.0.1:7897):",
+  "settings.proxy.urlLabel": "로컬 프록시 URL (예: http://127.0.0.1:7890):",
   "settings.proxy.bypassLabel": "우회 목록 NO_PROXY:",
   "settings.proxy.testBtn": "🔍 프록시 연결 테스트",
   "settings.colors.title": "🎨 지표 및 배경 색상",

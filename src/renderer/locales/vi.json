@@ -396,7 +396,7 @@
   "settings.clientLang.sourceValue": "Anti GravityTrung Quốc · Cộng đồng",
   "settings.proxy.title": "🌐 Proxy cục bộ không có TUN",
   "settings.proxy.statusLabel": "Cấu hình và trạng thái proxy",
-  "settings.proxy.urlLabel": "Proxy cục bộ URL, ví dụ: http://127.0.0.1:7897:",
+  "settings.proxy.urlLabel": "Proxy cục bộ URL, ví dụ: http://127.0.0.1:7890:",
   "settings.proxy.bypassLabel": "Bỏ qua danh sách NO_PROXY:",
   "settings.proxy.testBtn": "🔍 Kiểm tra kết nối proxy",
   "settings.colors.title": "🎨 Màu nền và số liệu",

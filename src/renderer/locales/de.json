@@ -396,7 +396,7 @@
   "settings.clientLang.sourceValue": "AntigravityChinese · Community",
   "settings.proxy.title": "🌐 Lokaler Proxy ohne TUN",
   "settings.proxy.statusLabel": "Proxy-Konfiguration & -Status",
-  "settings.proxy.urlLabel": "Lokale Proxy-URL, z. B. http://127.0.0.1:7897:",
+  "settings.proxy.urlLabel": "Lokale Proxy-URL, z. B. http://127.0.0.1:7890:",
   "settings.proxy.bypassLabel": "Ausnahmeliste NO_PROXY:",
   "settings.proxy.testBtn": "🔍 Proxy-Verbindung testen",
   "settings.colors.title": "🎨 Metrik- & Hintergrundfarben",

@@ -396,7 +396,7 @@
   "settings.clientLang.sourceValue": "एंटीग्रेविटीचीनी · समुदाय",
   "settings.proxy.title": "🌐 TUN-मुक्त स्थानीय प्रॉक्सी",
   "settings.proxy.statusLabel": "प्रॉक्सी कॉन्फ़िगरेशन और स्थिति",
-  "settings.proxy.urlLabel": "स्थानीय प्रॉक्सी URL, उदा. http://127.0.0.1:7897:",
+  "settings.proxy.urlLabel": "स्थानीय प्रॉक्सी URL, उदा. http://127.0.0.1:7890:",
   "settings.proxy.bypassLabel": "बाईपास सूची NO_PROXY:",
   "settings.proxy.testBtn": "🔍 प्रॉक्सी कनेक्टिविटी का परीक्षण करें",
   "settings.colors.title": "🎨 मीट्रिक और पृष्ठभूमि रंग",
